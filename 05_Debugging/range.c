@@ -23,9 +23,9 @@ int main(int argc, char *argv[]) {
         }
     }
     else
-        fprintf(stderr, "Generate arithmetic progression. Usage:\n\t"\
-            "%s N\tproduces [0, 1, ... N-1];\n\t"\
-            "%s M N\tproduces [M, M+1, ... N-1];\n\t"\
-            "%s M N S\tproduces [M, M+S, M+2S, ... N-1].\n", argv[0], argv[0], argv[0]);
+        fprintf(stderr, "Generate arithmetic progression. Usage:\n"
+            "  %s N      produces [0, 1, ... N-1];\n"
+            "  %s M N    produces [M, M+1, ... N-1];\n"
+            "  %s M N S  produces [M, M+S, M+2S, ... N-1].\n", argv[0], argv[0], argv[0]);
     return 0;
 }
